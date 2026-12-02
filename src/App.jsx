@@ -66,7 +66,9 @@ export default function App() {
 
         <section id="contact">
           <h2>Contact</h2>
-          <p>You can reach me via email at jerichomc255@gmail.com</p>
+          <p>You can reach me via email at <a href="mailto:jerichomc255@gmail.com">jerichomc255@gmail.com</a></p>
+          <p><a href="https://www.linkedin.com/in/jericho-mccullough-1a6a85209/" target="_blank" rel="noopener noreferrer">LinkedIn</a></p>
+          <p><a href="https://github.com/jerichomc" target="_blank" rel="noopener noreferrer">GitHub</a></p>
         </section>
       </main>
     </>
