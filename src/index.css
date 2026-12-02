@@ -50,3 +50,22 @@ nav {
     border-radius: 0.75rem;
     margin-top: 1.5rem;
 }
+
+#about {
+  max-width: 65ch;
+}
+
+a:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 4px;
+}
+
+.button {
+  display: inline-block;
+  padding: 0.75rem 1.25rem;
+  background-color: var(--color-accent);
+  color: var(--color-background);
+  text-decoration: none;
+  border-radius: 0.5rem;
+  font-weight: 600;
+}

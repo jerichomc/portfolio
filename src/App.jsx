@@ -14,6 +14,7 @@ export default function App() {
         <section id="hero">
           <h1>Jericho McCullough</h1>
           <p>Software Engineer</p>
+          <a href="#projects" className="button">View my work</a>
         </section>
 
         <section id="projects">
